@@ -1,0 +1,35 @@
+# Exclude datasets / logs (as requested)
+DFEW/
+MAFW/
+log/
+log1/
+log_ctm/
+
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+
+
+# model weights
+*.pth
+*.pt
